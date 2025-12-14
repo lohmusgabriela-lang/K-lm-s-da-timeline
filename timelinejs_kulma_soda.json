@@ -1,0 +1,524 @@
+{
+  "title": {
+    "text": {
+      "headline": "Külm sõda: kujunemine, vastasseisud ja kriisid",
+      "text": "Koostatud sinu ja õpetaja slaidide põhjal. Sobib KnightLab TimelineJS kasutamiseks."
+    }
+  },
+  "events": [
+    {
+      "start_date": {
+        "year": 1943,
+        "month": 1,
+        "day": 14
+      },
+      "end_date": {
+        "year": 1943,
+        "month": 1,
+        "day": 24
+      },
+      "text": {
+        "headline": "Casablanca konverents",
+        "text": "Liitlased arutasid sõja eesmärke ja põhimõtet „tingimusteta kapituleerumine“; kujunesid sõjajärgse korra alused."
+      },
+      "group": "Sõjaaegsed konverentsid"
+    },
+    {
+      "start_date": {
+        "year": 1943,
+        "month": 11,
+        "day": 22
+      },
+      "end_date": {
+        "year": 1943,
+        "month": 11,
+        "day": 26
+      },
+      "text": {
+        "headline": "Kairo konverents",
+        "text": "Liitlased arutasid Aasia ja Vaikse ookeani sõjategevust ning Jaapani alistamise küsimusi."
+      },
+      "group": "Sõjaaegsed konverentsid"
+    },
+    {
+      "start_date": {
+        "year": 1943,
+        "month": 11,
+        "day": 28
+      },
+      "end_date": {
+        "year": 1943,
+        "month": 12,
+        "day": 1
+      },
+      "text": {
+        "headline": "Teherani konverents",
+        "text": "Stalin, Roosevelt ja Churchill leppisid kokku teise rinde avamises; arutati Poola piiri nihutamist ja Balti küsimust."
+      },
+      "group": "Sõjaaegsed konverentsid"
+    },
+    {
+      "start_date": {
+        "year": 1945,
+        "month": 2,
+        "day": 4
+      },
+      "end_date": {
+        "year": 1945,
+        "month": 2,
+        "day": 11
+      },
+      "text": {
+        "headline": "Jalta (Krimmi) konverents",
+        "text": "Kokkulepped Saksamaa tuleviku (demilitariseerimine/denatsifitseerimine) ja mõjusfääride üle; kinnitati NSV Liidu 1940. a piirid (sh Balti riigid)."
+      },
+      "group": "Sõjaaegsed konverentsid"
+    },
+    {
+      "start_date": {
+        "year": 1945,
+        "month": 7,
+        "day": 17
+      },
+      "end_date": {
+        "year": 1945,
+        "month": 8,
+        "day": 2
+      },
+      "text": {
+        "headline": "Potsdami konverents",
+        "text": "Saksamaa okupeerimine ja „4D“ poliitika; kinnitati okupatsioonitsoonid ja liitlaste kontrollikorra põhimõtted."
+      },
+      "group": "Sõjaaegsed konverentsid"
+    },
+    {
+      "start_date": {
+        "year": 1945,
+        "month": 8,
+        "day": 6
+      },
+      "text": {
+        "headline": "Aatomipomm Hiroshimale",
+        "text": "USA kasutas tuumarelva (Little Boy). Sõja lõpp Aasias kiirenes."
+      },
+      "group": "II maailmasõja lõpp"
+    },
+    {
+      "start_date": {
+        "year": 1945,
+        "month": 8,
+        "day": 9
+      },
+      "text": {
+        "headline": "Aatomipomm Nagasakile",
+        "text": "USA kasutas tuumarelva (Fat Man)."
+      },
+      "group": "II maailmasõja lõpp"
+    },
+    {
+      "start_date": {
+        "year": 1945,
+        "month": 9,
+        "day": 2
+      },
+      "text": {
+        "headline": "Jaapani kapituleerumine",
+        "text": "Jaapan alistus; II maailmasõda lõppes ka Aasias."
+      },
+      "group": "II maailmasõja lõpp"
+    },
+    {
+      "start_date": {
+        "year": 1946,
+        "month": 7,
+        "day": 29
+      },
+      "end_date": {
+        "year": 1946,
+        "month": 10,
+        "day": 15
+      },
+      "text": {
+        "headline": "Pariisi rahukonverents",
+        "text": "Arutati sõjajärgseid rahulepinguid Euroopa teljeriikidega."
+      },
+      "group": "Sõjajärgne kord"
+    },
+    {
+      "start_date": {
+        "year": 1947,
+        "month": 2,
+        "day": 10
+      },
+      "text": {
+        "headline": "Rahulepingud (Pariis) allkirjastati",
+        "text": "Sõlmiti rahulepingud (Itaalia, Rumeenia, Ungari, Bulgaaria, Soome); kinnistati sõjajärgne Euroopa."
+      },
+      "group": "Sõjajärgne kord"
+    },
+    {
+      "start_date": {
+        "year": 1945,
+        "month": 11,
+        "day": 20
+      },
+      "end_date": {
+        "year": 1946,
+        "month": 10,
+        "day": 1
+      },
+      "text": {
+        "headline": "Nürnbergi protsess",
+        "text": "Sõjasüüdlaste kohtu alla andmine; kinnistati põhimõte, et agressioon ja sõjakuriteod on karistatavad."
+      },
+      "group": "Sõjajärgne kord"
+    },
+    {
+      "start_date": {
+        "year": 1945,
+        "month": 10,
+        "day": 24
+      },
+      "text": {
+        "headline": "ÜRO ametlik asutamine",
+        "text": "Loodi ÜRO, et hoida ära uus maailmasõda ja lahendada konflikte diplomaatiliselt."
+      },
+      "group": "Sõjajärgne kord"
+    },
+    {
+      "start_date": {
+        "year": 1946,
+        "month": 2,
+        "day": 9
+      },
+      "text": {
+        "headline": "Stalini kõne (sõdade paratamatus)",
+        "text": "Stalin rõhutas sõdade paratamatust; Läänes tõlgendati seda kui valmisolekut konfliktiks."
+      },
+      "group": "Külma sõja algus"
+    },
+    {
+      "start_date": {
+        "year": 1946,
+        "month": 3,
+        "day": 5
+      },
+      "text": {
+        "headline": "Churchilli Fultoni kõne („raudne eesriie“)",
+        "text": "Hoiatus kommunismi laienemise eest; kutsus Läänt ühtsusele ja vastuseisule."
+      },
+      "group": "Külma sõja algus"
+    },
+    {
+      "start_date": {
+        "year": 1947,
+        "month": 3,
+        "day": 12
+      },
+      "text": {
+        "headline": "Trumani doktriin",
+        "text": "USA eesmärk: toetada riike, keda ohustab kommunism; algas kommunismi „piiramise“ poliitika."
+      },
+      "group": "Külma sõja algus"
+    },
+    {
+      "start_date": {
+        "year": 1947,
+        "month": 6,
+        "day": 5
+      },
+      "text": {
+        "headline": "Marshalli plaan (välja kuulutatud)",
+        "text": "USA majandusabi Euroopa ülesehitamiseks; eesmärk stabiliseerida Lääne-Euroopa ja nõrgestada kommunistide mõju."
+      },
+      "group": "Külma sõja algus"
+    },
+    {
+      "start_date": {
+        "year": 1948,
+        "month": 3,
+        "day": 17
+      },
+      "text": {
+        "headline": "Lääneliit / Brüsseli leping",
+        "text": "Suurbritannia, Prantsusmaa ja Benelux riigid tihendasid koostööd NSV Liidu ohu vastu; eelhoiak NATO-le."
+      },
+      "group": "Blokid ja liidud"
+    },
+    {
+      "start_date": {
+        "year": 1948,
+        "month": 6,
+        "day": 25
+      },
+      "end_date": {
+        "year": 1949,
+        "month": 5,
+        "day": 12
+      },
+      "text": {
+        "headline": "Berliini blokaad ja õhusild",
+        "text": "NSV Liit katkestas Lääne-Berliini maismaaühendused; Lääs varustas linna õhusilla kaudu. Blokaad ebaõnnestus ja lõpetati."
+      },
+      "group": "Kriisid Euroopas"
+    },
+    {
+      "start_date": {
+        "year": 1949,
+        "month": 1,
+        "day": 25
+      },
+      "text": {
+        "headline": "VMN (Comecon) asutamine",
+        "text": "NSV Liidu juhitud majanduskoostöö idablokis vastukaaluks Marshalli plaanile."
+      },
+      "group": "Blokid ja liidud"
+    },
+    {
+      "start_date": {
+        "year": 1949,
+        "month": 4,
+        "day": 4
+      },
+      "text": {
+        "headline": "NATO asutamine",
+        "text": "Kollektiivkaitse liit: rünnak ühe vastu on rünnak kõigi vastu; eesmärk heidutada NSV Liitu."
+      },
+      "group": "Blokid ja liidud"
+    },
+    {
+      "start_date": {
+        "year": 1949,
+        "month": 8,
+        "day": 29
+      },
+      "text": {
+        "headline": "NSV Liidu esimene aatomipomm",
+        "text": "NSV Liit lõpetas USA tuumamonopoli; võidurelvastumine kiirenes."
+      },
+      "group": "Võidurelvastumine"
+    },
+    {
+      "start_date": {
+        "year": 1952,
+        "month": 11,
+        "day": 1
+      },
+      "text": {
+        "headline": "USA termotuumapomm (vesinikupomm)",
+        "text": "USA katsetas senisest palju võimsamat tuumarelva; heidutus kasvas."
+      },
+      "group": "Võidurelvastumine"
+    },
+    {
+      "start_date": {
+        "year": 1953,
+        "month": 8,
+        "day": 12
+      },
+      "text": {
+        "headline": "NSV Liidu termotuumapomm",
+        "text": "NSV Liit katsetas termotuumarelva; relvastusvõistlus teravnes."
+      },
+      "group": "Võidurelvastumine"
+    },
+    {
+      "start_date": {
+        "year": 1955,
+        "month": 5,
+        "day": 14
+      },
+      "text": {
+        "headline": "Varssavi Lepingu Organisatsioon (VLO)",
+        "text": "Idabloki sõjaline liit vastukaaluks NATO-le; kinnistas NSV Liidu kontrolli satelliitriikide üle."
+      },
+      "group": "Blokid ja liidud"
+    },
+    {
+      "start_date": {
+        "year": 1950,
+        "month": 6,
+        "day": 25
+      },
+      "end_date": {
+        "year": 1953,
+        "month": 7,
+        "day": 27
+      },
+      "text": {
+        "headline": "Korea sõda",
+        "text": "Põhja-Korea ründas Lõuna-Koread; USA/ÜRO toetas lõunat, Hiina põhja. Sõda lõppes vaherahuga ja Korea jäi jagatuks."
+      },
+      "group": "Sõjad"
+    },
+    {
+      "start_date": {
+        "year": 1953,
+        "month": 6,
+        "day": 17
+      },
+      "text": {
+        "headline": "Ida-Berliini ülestõus",
+        "text": "Tööliste protestid SDV-s; NSV Liit surus ülestõusu maha."
+      },
+      "group": "Kriisid Euroopas"
+    },
+    {
+      "start_date": {
+        "year": 1956,
+        "month": 10,
+        "day": 23
+      },
+      "end_date": {
+        "year": 1956,
+        "month": 11,
+        "day": 10
+      },
+      "text": {
+        "headline": "Ungari ülestõus",
+        "text": "Reformimeelsed püüdsid vabaneda NSV Liidu kontrollist; Punaarmee surus ülestõusu maha, algas suur põgenemine."
+      },
+      "group": "Kriisid Euroopas"
+    },
+    {
+      "start_date": {
+        "year": 1956,
+        "month": 10,
+        "day": 29
+      },
+      "end_date": {
+        "year": 1956,
+        "month": 12,
+        "day": 7
+      },
+      "text": {
+        "headline": "Suessi kriis",
+        "text": "Egiptus natsionaliseeris Suessi kanali; Iisrael, Suurbritannia ja Prantsusmaa ründasid. Rahvusvaheline surve sundis taanduma; USA ja NSV Liidu roll kasvas."
+      },
+      "group": "Kriisid Lähis-Idas"
+    },
+    {
+      "start_date": {
+        "year": 1958,
+        "month": 11,
+        "day": 27
+      },
+      "end_date": {
+        "year": 1961,
+        "month": 8,
+        "day": 13
+      },
+      "text": {
+        "headline": "Berliini kriis ja müüri ehitus",
+        "text": "SDV püüdis peatada põgenemise läände; kulmineerus Berliini müüri rajamisega (1961)."
+      },
+      "group": "Kriisid Euroopas"
+    },
+    {
+      "start_date": {
+        "year": 1962,
+        "month": 10,
+        "day": 16
+      },
+      "end_date": {
+        "year": 1962,
+        "month": 10,
+        "day": 28
+      },
+      "text": {
+        "headline": "Kuuba raketikriis",
+        "text": "NSV Liit paigutas Kuubale rakette; USA kehtestas meretõkke. Kokkulepe: NSV Liit viis raketid ära, USA lubas Kuubat mitte rünnata ja eemaldada raketid Türgist."
+      },
+      "group": "Kriisid Ameerikas"
+    },
+    {
+      "start_date": {
+        "year": 1968,
+        "month": 8,
+        "day": 20
+      },
+      "end_date": {
+        "year": 1968,
+        "month": 8,
+        "day": 21
+      },
+      "text": {
+        "headline": "Praha kevade mahasurumine",
+        "text": "Tšehhoslovakkia reformid (“Praha kevad”) lõpetati Varssavi pakti vägede sissetungiga; NSV Liit säilitas kontrolli."
+      },
+      "group": "Kriisid Euroopas"
+    },
+    {
+      "start_date": {
+        "year": 1945,
+        "month": 9,
+        "day": 2
+      },
+      "text": {
+        "headline": "Ho Chi Minh kuulutab välja Vietnami Demokraatliku Vabariigi",
+        "text": "Algas võitlus Prantsusmaa koloniaalvõimu vastu; Indohiina konfliktidest kasvas hiljem Vietnami sõda."
+      },
+      "group": "Sõjad"
+    },
+    {
+      "start_date": {
+        "year": 1954,
+        "month": 7,
+        "day": 21
+      },
+      "text": {
+        "headline": "Vietnam jagatakse (Genfi kokkulepped)",
+        "text": "Vietnam jagati Põhja- ja Lõuna-Vietnamiks; vastasseis jätkus ja paisus külma sõja konfliktiks."
+      },
+      "group": "Sõjad"
+    },
+    {
+      "start_date": {
+        "year": 1964,
+        "month": 8,
+        "day": 7
+      },
+      "text": {
+        "headline": "USA sekkumine laieneb Vietnami sõjas",
+        "text": "USA suurendas sõjalist osalust; sõda eskaleerus (pommitamised, suur väekontingent)."
+      },
+      "group": "Sõjad"
+    },
+    {
+      "start_date": {
+        "year": 1973,
+        "month": 1,
+        "day": 27
+      },
+      "text": {
+        "headline": "Pariisi rahuleping Vietnami sõjas",
+        "text": "USA taandus; Põhja- ja Lõuna-Vietnam jäid formaalselt alles, kuid sõjategevus jätkus."
+      },
+      "group": "Sõjad"
+    },
+    {
+      "start_date": {
+        "year": 1975,
+        "month": 4,
+        "day": 30
+      },
+      "text": {
+        "headline": "Saigon langeb",
+        "text": "Kommunistid vallutasid Lõuna-Vietnami pealinna; sõja viimane pööre."
+      },
+      "group": "Sõjad"
+    },
+    {
+      "start_date": {
+        "year": 1976,
+        "month": 7,
+        "day": 2
+      },
+      "text": {
+        "headline": "Vietnam ühineb",
+        "text": "Põhja- ja Lõuna-Vietnam ühinesid üheks Vietnami Sotsialistlikuks Vabariigiks."
+      },
+      "group": "Sõjad"
+    }
+  ]
+}
