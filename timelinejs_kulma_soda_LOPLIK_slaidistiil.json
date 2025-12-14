@@ -1,0 +1,524 @@
+{
+  "title": {
+    "text": {
+      "headline": "Külm sõda: kujunemine, vastasseisud ja kriisid",
+      "text": "Koostatud sinu ja õpetaja slaidide põhjal. Sobib KnightLab TimelineJS kasutamiseks."
+    }
+  },
+  "events": [
+    {
+      "start_date": {
+        "year": 1943,
+        "month": 1,
+        "day": 14
+      },
+      "end_date": {
+        "year": 1943,
+        "month": 1,
+        "day": 24
+      },
+      "text": {
+        "headline": "Casablanca konverents",
+        "text": "<b>Taust ja kontekst:</b> Sündmus leidis aset külma sõja kujunemise perioodil, mil maailm jagunes järk-järgult kaheks vastandlikuks leeriks – USA juhitud demokraatlikuks Lääneks ja NSV Liidu juhitud kommunistlikuks Idaks.<br><br><b>Mis toimus:</b> Liitlased arutasid sõja eesmärke ja põhimõtet „tingimusteta kapituleerumine“; kujunesid sõjajärgse korra alused.<br><br><b>Miks / eesmärk:</b> Mõlema poole eesmärgiks oli kindlustada oma mõjusfäär, tagada julgeolek ning takistada vastasleeri poliitilise ja ideoloogilise mõju levikut. Seda põhjendati sageli nii julgeoleku kui ka ideoloogiliste väärtustega.<br><br><b>Olulised mõisted ja rõhuasetus (nagu slaididel):</b> mõjusfäärid, pidurdamispoliitika, raudne eesriie, ideoloogiline vastasseis, sõjaline ja poliitiline heidutus.<br><br><b>Tagajärg ja tähendus:</b> Sündmus süvendas vastastikust umbusku ning mõjutas otseselt järgmisi samme külma sõja arengus, sealhulgas liitude loomist, kriiside teket ja võidurelvastumist."
+      },
+      "group": "Sõjaaegsed konverentsid"
+    },
+    {
+      "start_date": {
+        "year": 1943,
+        "month": 11,
+        "day": 22
+      },
+      "end_date": {
+        "year": 1943,
+        "month": 11,
+        "day": 26
+      },
+      "text": {
+        "headline": "Kairo konverents",
+        "text": "<b>Taust ja kontekst:</b> Sündmus leidis aset külma sõja kujunemise perioodil, mil maailm jagunes järk-järgult kaheks vastandlikuks leeriks – USA juhitud demokraatlikuks Lääneks ja NSV Liidu juhitud kommunistlikuks Idaks.<br><br><b>Mis toimus:</b> Liitlased arutasid Aasia ja Vaikse ookeani sõjategevust ning Jaapani alistamise küsimusi.<br><br><b>Miks / eesmärk:</b> Mõlema poole eesmärgiks oli kindlustada oma mõjusfäär, tagada julgeolek ning takistada vastasleeri poliitilise ja ideoloogilise mõju levikut. Seda põhjendati sageli nii julgeoleku kui ka ideoloogiliste väärtustega.<br><br><b>Olulised mõisted ja rõhuasetus (nagu slaididel):</b> mõjusfäärid, pidurdamispoliitika, raudne eesriie, ideoloogiline vastasseis, sõjaline ja poliitiline heidutus.<br><br><b>Tagajärg ja tähendus:</b> Sündmus süvendas vastastikust umbusku ning mõjutas otseselt järgmisi samme külma sõja arengus, sealhulgas liitude loomist, kriiside teket ja võidurelvastumist."
+      },
+      "group": "Sõjaaegsed konverentsid"
+    },
+    {
+      "start_date": {
+        "year": 1943,
+        "month": 11,
+        "day": 28
+      },
+      "end_date": {
+        "year": 1943,
+        "month": 12,
+        "day": 1
+      },
+      "text": {
+        "headline": "Teherani konverents",
+        "text": "<b>Taust ja kontekst:</b> Sündmus leidis aset külma sõja kujunemise perioodil, mil maailm jagunes järk-järgult kaheks vastandlikuks leeriks – USA juhitud demokraatlikuks Lääneks ja NSV Liidu juhitud kommunistlikuks Idaks.<br><br><b>Mis toimus:</b> Stalin, Roosevelt ja Churchill leppisid kokku teise rinde avamises; arutati Poola piiri nihutamist ja Balti küsimust.<br><br><b>Miks / eesmärk:</b> Mõlema poole eesmärgiks oli kindlustada oma mõjusfäär, tagada julgeolek ning takistada vastasleeri poliitilise ja ideoloogilise mõju levikut. Seda põhjendati sageli nii julgeoleku kui ka ideoloogiliste väärtustega.<br><br><b>Olulised mõisted ja rõhuasetus (nagu slaididel):</b> mõjusfäärid, pidurdamispoliitika, raudne eesriie, ideoloogiline vastasseis, sõjaline ja poliitiline heidutus.<br><br><b>Tagajärg ja tähendus:</b> Sündmus süvendas vastastikust umbusku ning mõjutas otseselt järgmisi samme külma sõja arengus, sealhulgas liitude loomist, kriiside teket ja võidurelvastumist."
+      },
+      "group": "Sõjaaegsed konverentsid"
+    },
+    {
+      "start_date": {
+        "year": 1945,
+        "month": 2,
+        "day": 4
+      },
+      "end_date": {
+        "year": 1945,
+        "month": 2,
+        "day": 11
+      },
+      "text": {
+        "headline": "Jalta (Krimmi) konverents",
+        "text": "<b>Taust ja kontekst:</b> Sündmus leidis aset külma sõja kujunemise perioodil, mil maailm jagunes järk-järgult kaheks vastandlikuks leeriks – USA juhitud demokraatlikuks Lääneks ja NSV Liidu juhitud kommunistlikuks Idaks.<br><br><b>Mis toimus:</b> Kokkulepped Saksamaa tuleviku (demilitariseerimine/denatsifitseerimine) ja mõjusfääride üle; kinnitati NSV Liidu 1940. a piirid (sh Balti riigid).<br><br><b>Miks / eesmärk:</b> Mõlema poole eesmärgiks oli kindlustada oma mõjusfäär, tagada julgeolek ning takistada vastasleeri poliitilise ja ideoloogilise mõju levikut. Seda põhjendati sageli nii julgeoleku kui ka ideoloogiliste väärtustega.<br><br><b>Olulised mõisted ja rõhuasetus (nagu slaididel):</b> mõjusfäärid, pidurdamispoliitika, raudne eesriie, ideoloogiline vastasseis, sõjaline ja poliitiline heidutus.<br><br><b>Tagajärg ja tähendus:</b> Sündmus süvendas vastastikust umbusku ning mõjutas otseselt järgmisi samme külma sõja arengus, sealhulgas liitude loomist, kriiside teket ja võidurelvastumist."
+      },
+      "group": "Sõjaaegsed konverentsid"
+    },
+    {
+      "start_date": {
+        "year": 1945,
+        "month": 7,
+        "day": 17
+      },
+      "end_date": {
+        "year": 1945,
+        "month": 8,
+        "day": 2
+      },
+      "text": {
+        "headline": "Potsdami konverents",
+        "text": "<b>Taust ja kontekst:</b> Sündmus leidis aset külma sõja kujunemise perioodil, mil maailm jagunes järk-järgult kaheks vastandlikuks leeriks – USA juhitud demokraatlikuks Lääneks ja NSV Liidu juhitud kommunistlikuks Idaks.<br><br><b>Mis toimus:</b> Saksamaa okupeerimine ja „4D“ poliitika; kinnitati okupatsioonitsoonid ja liitlaste kontrollikorra põhimõtted.<br><br><b>Miks / eesmärk:</b> Mõlema poole eesmärgiks oli kindlustada oma mõjusfäär, tagada julgeolek ning takistada vastasleeri poliitilise ja ideoloogilise mõju levikut. Seda põhjendati sageli nii julgeoleku kui ka ideoloogiliste väärtustega.<br><br><b>Olulised mõisted ja rõhuasetus (nagu slaididel):</b> mõjusfäärid, pidurdamispoliitika, raudne eesriie, ideoloogiline vastasseis, sõjaline ja poliitiline heidutus.<br><br><b>Tagajärg ja tähendus:</b> Sündmus süvendas vastastikust umbusku ning mõjutas otseselt järgmisi samme külma sõja arengus, sealhulgas liitude loomist, kriiside teket ja võidurelvastumist."
+      },
+      "group": "Sõjaaegsed konverentsid"
+    },
+    {
+      "start_date": {
+        "year": 1945,
+        "month": 8,
+        "day": 6
+      },
+      "text": {
+        "headline": "Aatomipomm Hiroshimale",
+        "text": "<b>Taust ja kontekst:</b> Sündmus leidis aset külma sõja kujunemise perioodil, mil maailm jagunes järk-järgult kaheks vastandlikuks leeriks – USA juhitud demokraatlikuks Lääneks ja NSV Liidu juhitud kommunistlikuks Idaks.<br><br><b>Mis toimus:</b> USA kasutas tuumarelva (Little Boy). Sõja lõpp Aasias kiirenes.<br><br><b>Miks / eesmärk:</b> Mõlema poole eesmärgiks oli kindlustada oma mõjusfäär, tagada julgeolek ning takistada vastasleeri poliitilise ja ideoloogilise mõju levikut. Seda põhjendati sageli nii julgeoleku kui ka ideoloogiliste väärtustega.<br><br><b>Olulised mõisted ja rõhuasetus (nagu slaididel):</b> mõjusfäärid, pidurdamispoliitika, raudne eesriie, ideoloogiline vastasseis, sõjaline ja poliitiline heidutus.<br><br><b>Tagajärg ja tähendus:</b> Sündmus süvendas vastastikust umbusku ning mõjutas otseselt järgmisi samme külma sõja arengus, sealhulgas liitude loomist, kriiside teket ja võidurelvastumist."
+      },
+      "group": "II maailmasõja lõpp"
+    },
+    {
+      "start_date": {
+        "year": 1945,
+        "month": 8,
+        "day": 9
+      },
+      "text": {
+        "headline": "Aatomipomm Nagasakile",
+        "text": "<b>Taust ja kontekst:</b> Sündmus leidis aset külma sõja kujunemise perioodil, mil maailm jagunes järk-järgult kaheks vastandlikuks leeriks – USA juhitud demokraatlikuks Lääneks ja NSV Liidu juhitud kommunistlikuks Idaks.<br><br><b>Mis toimus:</b> USA kasutas tuumarelva (Fat Man).<br><br><b>Miks / eesmärk:</b> Mõlema poole eesmärgiks oli kindlustada oma mõjusfäär, tagada julgeolek ning takistada vastasleeri poliitilise ja ideoloogilise mõju levikut. Seda põhjendati sageli nii julgeoleku kui ka ideoloogiliste väärtustega.<br><br><b>Olulised mõisted ja rõhuasetus (nagu slaididel):</b> mõjusfäärid, pidurdamispoliitika, raudne eesriie, ideoloogiline vastasseis, sõjaline ja poliitiline heidutus.<br><br><b>Tagajärg ja tähendus:</b> Sündmus süvendas vastastikust umbusku ning mõjutas otseselt järgmisi samme külma sõja arengus, sealhulgas liitude loomist, kriiside teket ja võidurelvastumist."
+      },
+      "group": "II maailmasõja lõpp"
+    },
+    {
+      "start_date": {
+        "year": 1945,
+        "month": 9,
+        "day": 2
+      },
+      "text": {
+        "headline": "Jaapani kapituleerumine",
+        "text": "<b>Taust ja kontekst:</b> Sündmus leidis aset külma sõja kujunemise perioodil, mil maailm jagunes järk-järgult kaheks vastandlikuks leeriks – USA juhitud demokraatlikuks Lääneks ja NSV Liidu juhitud kommunistlikuks Idaks.<br><br><b>Mis toimus:</b> Jaapan alistus; II maailmasõda lõppes ka Aasias.<br><br><b>Miks / eesmärk:</b> Mõlema poole eesmärgiks oli kindlustada oma mõjusfäär, tagada julgeolek ning takistada vastasleeri poliitilise ja ideoloogilise mõju levikut. Seda põhjendati sageli nii julgeoleku kui ka ideoloogiliste väärtustega.<br><br><b>Olulised mõisted ja rõhuasetus (nagu slaididel):</b> mõjusfäärid, pidurdamispoliitika, raudne eesriie, ideoloogiline vastasseis, sõjaline ja poliitiline heidutus.<br><br><b>Tagajärg ja tähendus:</b> Sündmus süvendas vastastikust umbusku ning mõjutas otseselt järgmisi samme külma sõja arengus, sealhulgas liitude loomist, kriiside teket ja võidurelvastumist."
+      },
+      "group": "II maailmasõja lõpp"
+    },
+    {
+      "start_date": {
+        "year": 1946,
+        "month": 7,
+        "day": 29
+      },
+      "end_date": {
+        "year": 1946,
+        "month": 10,
+        "day": 15
+      },
+      "text": {
+        "headline": "Pariisi rahukonverents",
+        "text": "<b>Taust ja kontekst:</b> Sündmus leidis aset külma sõja kujunemise perioodil, mil maailm jagunes järk-järgult kaheks vastandlikuks leeriks – USA juhitud demokraatlikuks Lääneks ja NSV Liidu juhitud kommunistlikuks Idaks.<br><br><b>Mis toimus:</b> Arutati sõjajärgseid rahulepinguid Euroopa teljeriikidega.<br><br><b>Miks / eesmärk:</b> Mõlema poole eesmärgiks oli kindlustada oma mõjusfäär, tagada julgeolek ning takistada vastasleeri poliitilise ja ideoloogilise mõju levikut. Seda põhjendati sageli nii julgeoleku kui ka ideoloogiliste väärtustega.<br><br><b>Olulised mõisted ja rõhuasetus (nagu slaididel):</b> mõjusfäärid, pidurdamispoliitika, raudne eesriie, ideoloogiline vastasseis, sõjaline ja poliitiline heidutus.<br><br><b>Tagajärg ja tähendus:</b> Sündmus süvendas vastastikust umbusku ning mõjutas otseselt järgmisi samme külma sõja arengus, sealhulgas liitude loomist, kriiside teket ja võidurelvastumist."
+      },
+      "group": "Sõjajärgne kord"
+    },
+    {
+      "start_date": {
+        "year": 1947,
+        "month": 2,
+        "day": 10
+      },
+      "text": {
+        "headline": "Rahulepingud (Pariis) allkirjastati",
+        "text": "<b>Taust ja kontekst:</b> Sündmus leidis aset külma sõja kujunemise perioodil, mil maailm jagunes järk-järgult kaheks vastandlikuks leeriks – USA juhitud demokraatlikuks Lääneks ja NSV Liidu juhitud kommunistlikuks Idaks.<br><br><b>Mis toimus:</b> Sõlmiti rahulepingud (Itaalia, Rumeenia, Ungari, Bulgaaria, Soome); kinnistati sõjajärgne Euroopa.<br><br><b>Miks / eesmärk:</b> Mõlema poole eesmärgiks oli kindlustada oma mõjusfäär, tagada julgeolek ning takistada vastasleeri poliitilise ja ideoloogilise mõju levikut. Seda põhjendati sageli nii julgeoleku kui ka ideoloogiliste väärtustega.<br><br><b>Olulised mõisted ja rõhuasetus (nagu slaididel):</b> mõjusfäärid, pidurdamispoliitika, raudne eesriie, ideoloogiline vastasseis, sõjaline ja poliitiline heidutus.<br><br><b>Tagajärg ja tähendus:</b> Sündmus süvendas vastastikust umbusku ning mõjutas otseselt järgmisi samme külma sõja arengus, sealhulgas liitude loomist, kriiside teket ja võidurelvastumist."
+      },
+      "group": "Sõjajärgne kord"
+    },
+    {
+      "start_date": {
+        "year": 1945,
+        "month": 11,
+        "day": 20
+      },
+      "end_date": {
+        "year": 1946,
+        "month": 10,
+        "day": 1
+      },
+      "text": {
+        "headline": "Nürnbergi protsess",
+        "text": "<b>Taust ja kontekst:</b> Sündmus leidis aset külma sõja kujunemise perioodil, mil maailm jagunes järk-järgult kaheks vastandlikuks leeriks – USA juhitud demokraatlikuks Lääneks ja NSV Liidu juhitud kommunistlikuks Idaks.<br><br><b>Mis toimus:</b> Sõjasüüdlaste kohtu alla andmine; kinnistati põhimõte, et agressioon ja sõjakuriteod on karistatavad.<br><br><b>Miks / eesmärk:</b> Mõlema poole eesmärgiks oli kindlustada oma mõjusfäär, tagada julgeolek ning takistada vastasleeri poliitilise ja ideoloogilise mõju levikut. Seda põhjendati sageli nii julgeoleku kui ka ideoloogiliste väärtustega.<br><br><b>Olulised mõisted ja rõhuasetus (nagu slaididel):</b> mõjusfäärid, pidurdamispoliitika, raudne eesriie, ideoloogiline vastasseis, sõjaline ja poliitiline heidutus.<br><br><b>Tagajärg ja tähendus:</b> Sündmus süvendas vastastikust umbusku ning mõjutas otseselt järgmisi samme külma sõja arengus, sealhulgas liitude loomist, kriiside teket ja võidurelvastumist."
+      },
+      "group": "Sõjajärgne kord"
+    },
+    {
+      "start_date": {
+        "year": 1945,
+        "month": 10,
+        "day": 24
+      },
+      "text": {
+        "headline": "ÜRO ametlik asutamine",
+        "text": "<b>Taust ja kontekst:</b> Sündmus leidis aset külma sõja kujunemise perioodil, mil maailm jagunes järk-järgult kaheks vastandlikuks leeriks – USA juhitud demokraatlikuks Lääneks ja NSV Liidu juhitud kommunistlikuks Idaks.<br><br><b>Mis toimus:</b> Loodi ÜRO, et hoida ära uus maailmasõda ja lahendada konflikte diplomaatiliselt.<br><br><b>Miks / eesmärk:</b> Mõlema poole eesmärgiks oli kindlustada oma mõjusfäär, tagada julgeolek ning takistada vastasleeri poliitilise ja ideoloogilise mõju levikut. Seda põhjendati sageli nii julgeoleku kui ka ideoloogiliste väärtustega.<br><br><b>Olulised mõisted ja rõhuasetus (nagu slaididel):</b> mõjusfäärid, pidurdamispoliitika, raudne eesriie, ideoloogiline vastasseis, sõjaline ja poliitiline heidutus.<br><br><b>Tagajärg ja tähendus:</b> Sündmus süvendas vastastikust umbusku ning mõjutas otseselt järgmisi samme külma sõja arengus, sealhulgas liitude loomist, kriiside teket ja võidurelvastumist."
+      },
+      "group": "Sõjajärgne kord"
+    },
+    {
+      "start_date": {
+        "year": 1946,
+        "month": 2,
+        "day": 9
+      },
+      "text": {
+        "headline": "Stalini kõne (sõdade paratamatus)",
+        "text": "<b>Taust ja kontekst:</b> Sündmus leidis aset külma sõja kujunemise perioodil, mil maailm jagunes järk-järgult kaheks vastandlikuks leeriks – USA juhitud demokraatlikuks Lääneks ja NSV Liidu juhitud kommunistlikuks Idaks.<br><br><b>Mis toimus:</b> Stalin rõhutas sõdade paratamatust; Läänes tõlgendati seda kui valmisolekut konfliktiks.<br><br><b>Miks / eesmärk:</b> Mõlema poole eesmärgiks oli kindlustada oma mõjusfäär, tagada julgeolek ning takistada vastasleeri poliitilise ja ideoloogilise mõju levikut. Seda põhjendati sageli nii julgeoleku kui ka ideoloogiliste väärtustega.<br><br><b>Olulised mõisted ja rõhuasetus (nagu slaididel):</b> mõjusfäärid, pidurdamispoliitika, raudne eesriie, ideoloogiline vastasseis, sõjaline ja poliitiline heidutus.<br><br><b>Tagajärg ja tähendus:</b> Sündmus süvendas vastastikust umbusku ning mõjutas otseselt järgmisi samme külma sõja arengus, sealhulgas liitude loomist, kriiside teket ja võidurelvastumist."
+      },
+      "group": "Külma sõja algus"
+    },
+    {
+      "start_date": {
+        "year": 1946,
+        "month": 3,
+        "day": 5
+      },
+      "text": {
+        "headline": "Churchilli Fultoni kõne („raudne eesriie“)",
+        "text": "<b>Taust ja kontekst:</b> Sündmus leidis aset külma sõja kujunemise perioodil, mil maailm jagunes järk-järgult kaheks vastandlikuks leeriks – USA juhitud demokraatlikuks Lääneks ja NSV Liidu juhitud kommunistlikuks Idaks.<br><br><b>Mis toimus:</b> Hoiatus kommunismi laienemise eest; kutsus Läänt ühtsusele ja vastuseisule.<br><br><b>Miks / eesmärk:</b> Mõlema poole eesmärgiks oli kindlustada oma mõjusfäär, tagada julgeolek ning takistada vastasleeri poliitilise ja ideoloogilise mõju levikut. Seda põhjendati sageli nii julgeoleku kui ka ideoloogiliste väärtustega.<br><br><b>Olulised mõisted ja rõhuasetus (nagu slaididel):</b> mõjusfäärid, pidurdamispoliitika, raudne eesriie, ideoloogiline vastasseis, sõjaline ja poliitiline heidutus.<br><br><b>Tagajärg ja tähendus:</b> Sündmus süvendas vastastikust umbusku ning mõjutas otseselt järgmisi samme külma sõja arengus, sealhulgas liitude loomist, kriiside teket ja võidurelvastumist."
+      },
+      "group": "Külma sõja algus"
+    },
+    {
+      "start_date": {
+        "year": 1947,
+        "month": 3,
+        "day": 12
+      },
+      "text": {
+        "headline": "Trumani doktriin",
+        "text": "<b>Taust ja kontekst:</b> Sündmus leidis aset külma sõja kujunemise perioodil, mil maailm jagunes järk-järgult kaheks vastandlikuks leeriks – USA juhitud demokraatlikuks Lääneks ja NSV Liidu juhitud kommunistlikuks Idaks.<br><br><b>Mis toimus:</b> USA eesmärk: toetada riike, keda ohustab kommunism; algas kommunismi „piiramise“ poliitika.<br><br><b>Miks / eesmärk:</b> Mõlema poole eesmärgiks oli kindlustada oma mõjusfäär, tagada julgeolek ning takistada vastasleeri poliitilise ja ideoloogilise mõju levikut. Seda põhjendati sageli nii julgeoleku kui ka ideoloogiliste väärtustega.<br><br><b>Olulised mõisted ja rõhuasetus (nagu slaididel):</b> mõjusfäärid, pidurdamispoliitika, raudne eesriie, ideoloogiline vastasseis, sõjaline ja poliitiline heidutus.<br><br><b>Tagajärg ja tähendus:</b> Sündmus süvendas vastastikust umbusku ning mõjutas otseselt järgmisi samme külma sõja arengus, sealhulgas liitude loomist, kriiside teket ja võidurelvastumist."
+      },
+      "group": "Külma sõja algus"
+    },
+    {
+      "start_date": {
+        "year": 1947,
+        "month": 6,
+        "day": 5
+      },
+      "text": {
+        "headline": "Marshalli plaan (välja kuulutatud)",
+        "text": "<b>Taust ja kontekst:</b> Sündmus leidis aset külma sõja kujunemise perioodil, mil maailm jagunes järk-järgult kaheks vastandlikuks leeriks – USA juhitud demokraatlikuks Lääneks ja NSV Liidu juhitud kommunistlikuks Idaks.<br><br><b>Mis toimus:</b> USA majandusabi Euroopa ülesehitamiseks; eesmärk stabiliseerida Lääne-Euroopa ja nõrgestada kommunistide mõju.<br><br><b>Miks / eesmärk:</b> Mõlema poole eesmärgiks oli kindlustada oma mõjusfäär, tagada julgeolek ning takistada vastasleeri poliitilise ja ideoloogilise mõju levikut. Seda põhjendati sageli nii julgeoleku kui ka ideoloogiliste väärtustega.<br><br><b>Olulised mõisted ja rõhuasetus (nagu slaididel):</b> mõjusfäärid, pidurdamispoliitika, raudne eesriie, ideoloogiline vastasseis, sõjaline ja poliitiline heidutus.<br><br><b>Tagajärg ja tähendus:</b> Sündmus süvendas vastastikust umbusku ning mõjutas otseselt järgmisi samme külma sõja arengus, sealhulgas liitude loomist, kriiside teket ja võidurelvastumist."
+      },
+      "group": "Külma sõja algus"
+    },
+    {
+      "start_date": {
+        "year": 1948,
+        "month": 3,
+        "day": 17
+      },
+      "text": {
+        "headline": "Lääneliit / Brüsseli leping",
+        "text": "<b>Taust ja kontekst:</b> Sündmus leidis aset külma sõja kujunemise perioodil, mil maailm jagunes järk-järgult kaheks vastandlikuks leeriks – USA juhitud demokraatlikuks Lääneks ja NSV Liidu juhitud kommunistlikuks Idaks.<br><br><b>Mis toimus:</b> Suurbritannia, Prantsusmaa ja Benelux riigid tihendasid koostööd NSV Liidu ohu vastu; eelhoiak NATO-le.<br><br><b>Miks / eesmärk:</b> Mõlema poole eesmärgiks oli kindlustada oma mõjusfäär, tagada julgeolek ning takistada vastasleeri poliitilise ja ideoloogilise mõju levikut. Seda põhjendati sageli nii julgeoleku kui ka ideoloogiliste väärtustega.<br><br><b>Olulised mõisted ja rõhuasetus (nagu slaididel):</b> mõjusfäärid, pidurdamispoliitika, raudne eesriie, ideoloogiline vastasseis, sõjaline ja poliitiline heidutus.<br><br><b>Tagajärg ja tähendus:</b> Sündmus süvendas vastastikust umbusku ning mõjutas otseselt järgmisi samme külma sõja arengus, sealhulgas liitude loomist, kriiside teket ja võidurelvastumist."
+      },
+      "group": "Blokid ja liidud"
+    },
+    {
+      "start_date": {
+        "year": 1948,
+        "month": 6,
+        "day": 25
+      },
+      "end_date": {
+        "year": 1949,
+        "month": 5,
+        "day": 12
+      },
+      "text": {
+        "headline": "Berliini blokaad ja õhusild",
+        "text": "<b>Taust ja kontekst:</b> Sündmus leidis aset külma sõja kujunemise perioodil, mil maailm jagunes järk-järgult kaheks vastandlikuks leeriks – USA juhitud demokraatlikuks Lääneks ja NSV Liidu juhitud kommunistlikuks Idaks.<br><br><b>Mis toimus:</b> NSV Liit katkestas Lääne-Berliini maismaaühendused; Lääs varustas linna õhusilla kaudu. Blokaad ebaõnnestus ja lõpetati.<br><br><b>Miks / eesmärk:</b> Mõlema poole eesmärgiks oli kindlustada oma mõjusfäär, tagada julgeolek ning takistada vastasleeri poliitilise ja ideoloogilise mõju levikut. Seda põhjendati sageli nii julgeoleku kui ka ideoloogiliste väärtustega.<br><br><b>Olulised mõisted ja rõhuasetus (nagu slaididel):</b> mõjusfäärid, pidurdamispoliitika, raudne eesriie, ideoloogiline vastasseis, sõjaline ja poliitiline heidutus.<br><br><b>Tagajärg ja tähendus:</b> Sündmus süvendas vastastikust umbusku ning mõjutas otseselt järgmisi samme külma sõja arengus, sealhulgas liitude loomist, kriiside teket ja võidurelvastumist."
+      },
+      "group": "Kriisid Euroopas"
+    },
+    {
+      "start_date": {
+        "year": 1949,
+        "month": 1,
+        "day": 25
+      },
+      "text": {
+        "headline": "VMN (Comecon) asutamine",
+        "text": "<b>Taust ja kontekst:</b> Sündmus leidis aset külma sõja kujunemise perioodil, mil maailm jagunes järk-järgult kaheks vastandlikuks leeriks – USA juhitud demokraatlikuks Lääneks ja NSV Liidu juhitud kommunistlikuks Idaks.<br><br><b>Mis toimus:</b> NSV Liidu juhitud majanduskoostöö idablokis vastukaaluks Marshalli plaanile.<br><br><b>Miks / eesmärk:</b> Mõlema poole eesmärgiks oli kindlustada oma mõjusfäär, tagada julgeolek ning takistada vastasleeri poliitilise ja ideoloogilise mõju levikut. Seda põhjendati sageli nii julgeoleku kui ka ideoloogiliste väärtustega.<br><br><b>Olulised mõisted ja rõhuasetus (nagu slaididel):</b> mõjusfäärid, pidurdamispoliitika, raudne eesriie, ideoloogiline vastasseis, sõjaline ja poliitiline heidutus.<br><br><b>Tagajärg ja tähendus:</b> Sündmus süvendas vastastikust umbusku ning mõjutas otseselt järgmisi samme külma sõja arengus, sealhulgas liitude loomist, kriiside teket ja võidurelvastumist."
+      },
+      "group": "Blokid ja liidud"
+    },
+    {
+      "start_date": {
+        "year": 1949,
+        "month": 4,
+        "day": 4
+      },
+      "text": {
+        "headline": "NATO asutamine",
+        "text": "<b>Taust ja kontekst:</b> Sündmus leidis aset külma sõja kujunemise perioodil, mil maailm jagunes järk-järgult kaheks vastandlikuks leeriks – USA juhitud demokraatlikuks Lääneks ja NSV Liidu juhitud kommunistlikuks Idaks.<br><br><b>Mis toimus:</b> Kollektiivkaitse liit: rünnak ühe vastu on rünnak kõigi vastu; eesmärk heidutada NSV Liitu.<br><br><b>Miks / eesmärk:</b> Mõlema poole eesmärgiks oli kindlustada oma mõjusfäär, tagada julgeolek ning takistada vastasleeri poliitilise ja ideoloogilise mõju levikut. Seda põhjendati sageli nii julgeoleku kui ka ideoloogiliste väärtustega.<br><br><b>Olulised mõisted ja rõhuasetus (nagu slaididel):</b> mõjusfäärid, pidurdamispoliitika, raudne eesriie, ideoloogiline vastasseis, sõjaline ja poliitiline heidutus.<br><br><b>Tagajärg ja tähendus:</b> Sündmus süvendas vastastikust umbusku ning mõjutas otseselt järgmisi samme külma sõja arengus, sealhulgas liitude loomist, kriiside teket ja võidurelvastumist."
+      },
+      "group": "Blokid ja liidud"
+    },
+    {
+      "start_date": {
+        "year": 1949,
+        "month": 8,
+        "day": 29
+      },
+      "text": {
+        "headline": "NSV Liidu esimene aatomipomm",
+        "text": "<b>Taust ja kontekst:</b> Sündmus leidis aset külma sõja kujunemise perioodil, mil maailm jagunes järk-järgult kaheks vastandlikuks leeriks – USA juhitud demokraatlikuks Lääneks ja NSV Liidu juhitud kommunistlikuks Idaks.<br><br><b>Mis toimus:</b> NSV Liit lõpetas USA tuumamonopoli; võidurelvastumine kiirenes.<br><br><b>Miks / eesmärk:</b> Mõlema poole eesmärgiks oli kindlustada oma mõjusfäär, tagada julgeolek ning takistada vastasleeri poliitilise ja ideoloogilise mõju levikut. Seda põhjendati sageli nii julgeoleku kui ka ideoloogiliste väärtustega.<br><br><b>Olulised mõisted ja rõhuasetus (nagu slaididel):</b> mõjusfäärid, pidurdamispoliitika, raudne eesriie, ideoloogiline vastasseis, sõjaline ja poliitiline heidutus.<br><br><b>Tagajärg ja tähendus:</b> Sündmus süvendas vastastikust umbusku ning mõjutas otseselt järgmisi samme külma sõja arengus, sealhulgas liitude loomist, kriiside teket ja võidurelvastumist."
+      },
+      "group": "Võidurelvastumine"
+    },
+    {
+      "start_date": {
+        "year": 1952,
+        "month": 11,
+        "day": 1
+      },
+      "text": {
+        "headline": "USA termotuumapomm (vesinikupomm)",
+        "text": "<b>Taust ja kontekst:</b> Sündmus leidis aset külma sõja kujunemise perioodil, mil maailm jagunes järk-järgult kaheks vastandlikuks leeriks – USA juhitud demokraatlikuks Lääneks ja NSV Liidu juhitud kommunistlikuks Idaks.<br><br><b>Mis toimus:</b> USA katsetas senisest palju võimsamat tuumarelva; heidutus kasvas.<br><br><b>Miks / eesmärk:</b> Mõlema poole eesmärgiks oli kindlustada oma mõjusfäär, tagada julgeolek ning takistada vastasleeri poliitilise ja ideoloogilise mõju levikut. Seda põhjendati sageli nii julgeoleku kui ka ideoloogiliste väärtustega.<br><br><b>Olulised mõisted ja rõhuasetus (nagu slaididel):</b> mõjusfäärid, pidurdamispoliitika, raudne eesriie, ideoloogiline vastasseis, sõjaline ja poliitiline heidutus.<br><br><b>Tagajärg ja tähendus:</b> Sündmus süvendas vastastikust umbusku ning mõjutas otseselt järgmisi samme külma sõja arengus, sealhulgas liitude loomist, kriiside teket ja võidurelvastumist."
+      },
+      "group": "Võidurelvastumine"
+    },
+    {
+      "start_date": {
+        "year": 1953,
+        "month": 8,
+        "day": 12
+      },
+      "text": {
+        "headline": "NSV Liidu termotuumapomm",
+        "text": "<b>Taust ja kontekst:</b> Sündmus leidis aset külma sõja kujunemise perioodil, mil maailm jagunes järk-järgult kaheks vastandlikuks leeriks – USA juhitud demokraatlikuks Lääneks ja NSV Liidu juhitud kommunistlikuks Idaks.<br><br><b>Mis toimus:</b> NSV Liit katsetas termotuumarelva; relvastusvõistlus teravnes.<br><br><b>Miks / eesmärk:</b> Mõlema poole eesmärgiks oli kindlustada oma mõjusfäär, tagada julgeolek ning takistada vastasleeri poliitilise ja ideoloogilise mõju levikut. Seda põhjendati sageli nii julgeoleku kui ka ideoloogiliste väärtustega.<br><br><b>Olulised mõisted ja rõhuasetus (nagu slaididel):</b> mõjusfäärid, pidurdamispoliitika, raudne eesriie, ideoloogiline vastasseis, sõjaline ja poliitiline heidutus.<br><br><b>Tagajärg ja tähendus:</b> Sündmus süvendas vastastikust umbusku ning mõjutas otseselt järgmisi samme külma sõja arengus, sealhulgas liitude loomist, kriiside teket ja võidurelvastumist."
+      },
+      "group": "Võidurelvastumine"
+    },
+    {
+      "start_date": {
+        "year": 1955,
+        "month": 5,
+        "day": 14
+      },
+      "text": {
+        "headline": "Varssavi Lepingu Organisatsioon (VLO)",
+        "text": "<b>Taust ja kontekst:</b> Sündmus leidis aset külma sõja kujunemise perioodil, mil maailm jagunes järk-järgult kaheks vastandlikuks leeriks – USA juhitud demokraatlikuks Lääneks ja NSV Liidu juhitud kommunistlikuks Idaks.<br><br><b>Mis toimus:</b> Idabloki sõjaline liit vastukaaluks NATO-le; kinnistas NSV Liidu kontrolli satelliitriikide üle.<br><br><b>Miks / eesmärk:</b> Mõlema poole eesmärgiks oli kindlustada oma mõjusfäär, tagada julgeolek ning takistada vastasleeri poliitilise ja ideoloogilise mõju levikut. Seda põhjendati sageli nii julgeoleku kui ka ideoloogiliste väärtustega.<br><br><b>Olulised mõisted ja rõhuasetus (nagu slaididel):</b> mõjusfäärid, pidurdamispoliitika, raudne eesriie, ideoloogiline vastasseis, sõjaline ja poliitiline heidutus.<br><br><b>Tagajärg ja tähendus:</b> Sündmus süvendas vastastikust umbusku ning mõjutas otseselt järgmisi samme külma sõja arengus, sealhulgas liitude loomist, kriiside teket ja võidurelvastumist."
+      },
+      "group": "Blokid ja liidud"
+    },
+    {
+      "start_date": {
+        "year": 1950,
+        "month": 6,
+        "day": 25
+      },
+      "end_date": {
+        "year": 1953,
+        "month": 7,
+        "day": 27
+      },
+      "text": {
+        "headline": "Korea sõda",
+        "text": "<b>Taust ja kontekst:</b> Sündmus leidis aset külma sõja kujunemise perioodil, mil maailm jagunes järk-järgult kaheks vastandlikuks leeriks – USA juhitud demokraatlikuks Lääneks ja NSV Liidu juhitud kommunistlikuks Idaks.<br><br><b>Mis toimus:</b> Põhja-Korea ründas Lõuna-Koread; USA/ÜRO toetas lõunat, Hiina põhja. Sõda lõppes vaherahuga ja Korea jäi jagatuks.<br><br><b>Miks / eesmärk:</b> Mõlema poole eesmärgiks oli kindlustada oma mõjusfäär, tagada julgeolek ning takistada vastasleeri poliitilise ja ideoloogilise mõju levikut. Seda põhjendati sageli nii julgeoleku kui ka ideoloogiliste väärtustega.<br><br><b>Olulised mõisted ja rõhuasetus (nagu slaididel):</b> mõjusfäärid, pidurdamispoliitika, raudne eesriie, ideoloogiline vastasseis, sõjaline ja poliitiline heidutus.<br><br><b>Tagajärg ja tähendus:</b> Sündmus süvendas vastastikust umbusku ning mõjutas otseselt järgmisi samme külma sõja arengus, sealhulgas liitude loomist, kriiside teket ja võidurelvastumist."
+      },
+      "group": "Sõjad"
+    },
+    {
+      "start_date": {
+        "year": 1953,
+        "month": 6,
+        "day": 17
+      },
+      "text": {
+        "headline": "Ida-Berliini ülestõus",
+        "text": "<b>Taust ja kontekst:</b> Sündmus leidis aset külma sõja kujunemise perioodil, mil maailm jagunes järk-järgult kaheks vastandlikuks leeriks – USA juhitud demokraatlikuks Lääneks ja NSV Liidu juhitud kommunistlikuks Idaks.<br><br><b>Mis toimus:</b> Tööliste protestid SDV-s; NSV Liit surus ülestõusu maha.<br><br><b>Miks / eesmärk:</b> Mõlema poole eesmärgiks oli kindlustada oma mõjusfäär, tagada julgeolek ning takistada vastasleeri poliitilise ja ideoloogilise mõju levikut. Seda põhjendati sageli nii julgeoleku kui ka ideoloogiliste väärtustega.<br><br><b>Olulised mõisted ja rõhuasetus (nagu slaididel):</b> mõjusfäärid, pidurdamispoliitika, raudne eesriie, ideoloogiline vastasseis, sõjaline ja poliitiline heidutus.<br><br><b>Tagajärg ja tähendus:</b> Sündmus süvendas vastastikust umbusku ning mõjutas otseselt järgmisi samme külma sõja arengus, sealhulgas liitude loomist, kriiside teket ja võidurelvastumist."
+      },
+      "group": "Kriisid Euroopas"
+    },
+    {
+      "start_date": {
+        "year": 1956,
+        "month": 10,
+        "day": 23
+      },
+      "end_date": {
+        "year": 1956,
+        "month": 11,
+        "day": 10
+      },
+      "text": {
+        "headline": "Ungari ülestõus",
+        "text": "<b>Taust ja kontekst:</b> Sündmus leidis aset külma sõja kujunemise perioodil, mil maailm jagunes järk-järgult kaheks vastandlikuks leeriks – USA juhitud demokraatlikuks Lääneks ja NSV Liidu juhitud kommunistlikuks Idaks.<br><br><b>Mis toimus:</b> Reformimeelsed püüdsid vabaneda NSV Liidu kontrollist; Punaarmee surus ülestõusu maha, algas suur põgenemine.<br><br><b>Miks / eesmärk:</b> Mõlema poole eesmärgiks oli kindlustada oma mõjusfäär, tagada julgeolek ning takistada vastasleeri poliitilise ja ideoloogilise mõju levikut. Seda põhjendati sageli nii julgeoleku kui ka ideoloogiliste väärtustega.<br><br><b>Olulised mõisted ja rõhuasetus (nagu slaididel):</b> mõjusfäärid, pidurdamispoliitika, raudne eesriie, ideoloogiline vastasseis, sõjaline ja poliitiline heidutus.<br><br><b>Tagajärg ja tähendus:</b> Sündmus süvendas vastastikust umbusku ning mõjutas otseselt järgmisi samme külma sõja arengus, sealhulgas liitude loomist, kriiside teket ja võidurelvastumist."
+      },
+      "group": "Kriisid Euroopas"
+    },
+    {
+      "start_date": {
+        "year": 1956,
+        "month": 10,
+        "day": 29
+      },
+      "end_date": {
+        "year": 1956,
+        "month": 12,
+        "day": 7
+      },
+      "text": {
+        "headline": "Suessi kriis",
+        "text": "<b>Taust ja kontekst:</b> Sündmus leidis aset külma sõja kujunemise perioodil, mil maailm jagunes järk-järgult kaheks vastandlikuks leeriks – USA juhitud demokraatlikuks Lääneks ja NSV Liidu juhitud kommunistlikuks Idaks.<br><br><b>Mis toimus:</b> Egiptus natsionaliseeris Suessi kanali; Iisrael, Suurbritannia ja Prantsusmaa ründasid. Rahvusvaheline surve sundis taanduma; USA ja NSV Liidu roll kasvas.<br><br><b>Miks / eesmärk:</b> Mõlema poole eesmärgiks oli kindlustada oma mõjusfäär, tagada julgeolek ning takistada vastasleeri poliitilise ja ideoloogilise mõju levikut. Seda põhjendati sageli nii julgeoleku kui ka ideoloogiliste väärtustega.<br><br><b>Olulised mõisted ja rõhuasetus (nagu slaididel):</b> mõjusfäärid, pidurdamispoliitika, raudne eesriie, ideoloogiline vastasseis, sõjaline ja poliitiline heidutus.<br><br><b>Tagajärg ja tähendus:</b> Sündmus süvendas vastastikust umbusku ning mõjutas otseselt järgmisi samme külma sõja arengus, sealhulgas liitude loomist, kriiside teket ja võidurelvastumist."
+      },
+      "group": "Kriisid Lähis-Idas"
+    },
+    {
+      "start_date": {
+        "year": 1958,
+        "month": 11,
+        "day": 27
+      },
+      "end_date": {
+        "year": 1961,
+        "month": 8,
+        "day": 13
+      },
+      "text": {
+        "headline": "Berliini kriis ja müüri ehitus",
+        "text": "<b>Taust ja kontekst:</b> Sündmus leidis aset külma sõja kujunemise perioodil, mil maailm jagunes järk-järgult kaheks vastandlikuks leeriks – USA juhitud demokraatlikuks Lääneks ja NSV Liidu juhitud kommunistlikuks Idaks.<br><br><b>Mis toimus:</b> SDV püüdis peatada põgenemise läände; kulmineerus Berliini müüri rajamisega (1961).<br><br><b>Miks / eesmärk:</b> Mõlema poole eesmärgiks oli kindlustada oma mõjusfäär, tagada julgeolek ning takistada vastasleeri poliitilise ja ideoloogilise mõju levikut. Seda põhjendati sageli nii julgeoleku kui ka ideoloogiliste väärtustega.<br><br><b>Olulised mõisted ja rõhuasetus (nagu slaididel):</b> mõjusfäärid, pidurdamispoliitika, raudne eesriie, ideoloogiline vastasseis, sõjaline ja poliitiline heidutus.<br><br><b>Tagajärg ja tähendus:</b> Sündmus süvendas vastastikust umbusku ning mõjutas otseselt järgmisi samme külma sõja arengus, sealhulgas liitude loomist, kriiside teket ja võidurelvastumist."
+      },
+      "group": "Kriisid Euroopas"
+    },
+    {
+      "start_date": {
+        "year": 1962,
+        "month": 10,
+        "day": 16
+      },
+      "end_date": {
+        "year": 1962,
+        "month": 10,
+        "day": 28
+      },
+      "text": {
+        "headline": "Kuuba raketikriis",
+        "text": "<b>Taust ja kontekst:</b> Sündmus leidis aset külma sõja kujunemise perioodil, mil maailm jagunes järk-järgult kaheks vastandlikuks leeriks – USA juhitud demokraatlikuks Lääneks ja NSV Liidu juhitud kommunistlikuks Idaks.<br><br><b>Mis toimus:</b> NSV Liit paigutas Kuubale rakette; USA kehtestas meretõkke. Kokkulepe: NSV Liit viis raketid ära, USA lubas Kuubat mitte rünnata ja eemaldada raketid Türgist.<br><br><b>Miks / eesmärk:</b> Mõlema poole eesmärgiks oli kindlustada oma mõjusfäär, tagada julgeolek ning takistada vastasleeri poliitilise ja ideoloogilise mõju levikut. Seda põhjendati sageli nii julgeoleku kui ka ideoloogiliste väärtustega.<br><br><b>Olulised mõisted ja rõhuasetus (nagu slaididel):</b> mõjusfäärid, pidurdamispoliitika, raudne eesriie, ideoloogiline vastasseis, sõjaline ja poliitiline heidutus.<br><br><b>Tagajärg ja tähendus:</b> Sündmus süvendas vastastikust umbusku ning mõjutas otseselt järgmisi samme külma sõja arengus, sealhulgas liitude loomist, kriiside teket ja võidurelvastumist."
+      },
+      "group": "Kriisid Ameerikas"
+    },
+    {
+      "start_date": {
+        "year": 1968,
+        "month": 8,
+        "day": 20
+      },
+      "end_date": {
+        "year": 1968,
+        "month": 8,
+        "day": 21
+      },
+      "text": {
+        "headline": "Praha kevade mahasurumine",
+        "text": "<b>Taust ja kontekst:</b> Sündmus leidis aset külma sõja kujunemise perioodil, mil maailm jagunes järk-järgult kaheks vastandlikuks leeriks – USA juhitud demokraatlikuks Lääneks ja NSV Liidu juhitud kommunistlikuks Idaks.<br><br><b>Mis toimus:</b> Tšehhoslovakkia reformid (“Praha kevad”) lõpetati Varssavi pakti vägede sissetungiga; NSV Liit säilitas kontrolli.<br><br><b>Miks / eesmärk:</b> Mõlema poole eesmärgiks oli kindlustada oma mõjusfäär, tagada julgeolek ning takistada vastasleeri poliitilise ja ideoloogilise mõju levikut. Seda põhjendati sageli nii julgeoleku kui ka ideoloogiliste väärtustega.<br><br><b>Olulised mõisted ja rõhuasetus (nagu slaididel):</b> mõjusfäärid, pidurdamispoliitika, raudne eesriie, ideoloogiline vastasseis, sõjaline ja poliitiline heidutus.<br><br><b>Tagajärg ja tähendus:</b> Sündmus süvendas vastastikust umbusku ning mõjutas otseselt järgmisi samme külma sõja arengus, sealhulgas liitude loomist, kriiside teket ja võidurelvastumist."
+      },
+      "group": "Kriisid Euroopas"
+    },
+    {
+      "start_date": {
+        "year": 1945,
+        "month": 9,
+        "day": 2
+      },
+      "text": {
+        "headline": "Ho Chi Minh kuulutab välja Vietnami Demokraatliku Vabariigi",
+        "text": "<b>Taust ja kontekst:</b> Sündmus leidis aset külma sõja kujunemise perioodil, mil maailm jagunes järk-järgult kaheks vastandlikuks leeriks – USA juhitud demokraatlikuks Lääneks ja NSV Liidu juhitud kommunistlikuks Idaks.<br><br><b>Mis toimus:</b> Algas võitlus Prantsusmaa koloniaalvõimu vastu; Indohiina konfliktidest kasvas hiljem Vietnami sõda.<br><br><b>Miks / eesmärk:</b> Mõlema poole eesmärgiks oli kindlustada oma mõjusfäär, tagada julgeolek ning takistada vastasleeri poliitilise ja ideoloogilise mõju levikut. Seda põhjendati sageli nii julgeoleku kui ka ideoloogiliste väärtustega.<br><br><b>Olulised mõisted ja rõhuasetus (nagu slaididel):</b> mõjusfäärid, pidurdamispoliitika, raudne eesriie, ideoloogiline vastasseis, sõjaline ja poliitiline heidutus.<br><br><b>Tagajärg ja tähendus:</b> Sündmus süvendas vastastikust umbusku ning mõjutas otseselt järgmisi samme külma sõja arengus, sealhulgas liitude loomist, kriiside teket ja võidurelvastumist."
+      },
+      "group": "Sõjad"
+    },
+    {
+      "start_date": {
+        "year": 1954,
+        "month": 7,
+        "day": 21
+      },
+      "text": {
+        "headline": "Vietnam jagatakse (Genfi kokkulepped)",
+        "text": "<b>Taust ja kontekst:</b> Sündmus leidis aset külma sõja kujunemise perioodil, mil maailm jagunes järk-järgult kaheks vastandlikuks leeriks – USA juhitud demokraatlikuks Lääneks ja NSV Liidu juhitud kommunistlikuks Idaks.<br><br><b>Mis toimus:</b> Vietnam jagati Põhja- ja Lõuna-Vietnamiks; vastasseis jätkus ja paisus külma sõja konfliktiks.<br><br><b>Miks / eesmärk:</b> Mõlema poole eesmärgiks oli kindlustada oma mõjusfäär, tagada julgeolek ning takistada vastasleeri poliitilise ja ideoloogilise mõju levikut. Seda põhjendati sageli nii julgeoleku kui ka ideoloogiliste väärtustega.<br><br><b>Olulised mõisted ja rõhuasetus (nagu slaididel):</b> mõjusfäärid, pidurdamispoliitika, raudne eesriie, ideoloogiline vastasseis, sõjaline ja poliitiline heidutus.<br><br><b>Tagajärg ja tähendus:</b> Sündmus süvendas vastastikust umbusku ning mõjutas otseselt järgmisi samme külma sõja arengus, sealhulgas liitude loomist, kriiside teket ja võidurelvastumist."
+      },
+      "group": "Sõjad"
+    },
+    {
+      "start_date": {
+        "year": 1964,
+        "month": 8,
+        "day": 7
+      },
+      "text": {
+        "headline": "USA sekkumine laieneb Vietnami sõjas",
+        "text": "<b>Taust ja kontekst:</b> Sündmus leidis aset külma sõja kujunemise perioodil, mil maailm jagunes järk-järgult kaheks vastandlikuks leeriks – USA juhitud demokraatlikuks Lääneks ja NSV Liidu juhitud kommunistlikuks Idaks.<br><br><b>Mis toimus:</b> USA suurendas sõjalist osalust; sõda eskaleerus (pommitamised, suur väekontingent).<br><br><b>Miks / eesmärk:</b> Mõlema poole eesmärgiks oli kindlustada oma mõjusfäär, tagada julgeolek ning takistada vastasleeri poliitilise ja ideoloogilise mõju levikut. Seda põhjendati sageli nii julgeoleku kui ka ideoloogiliste väärtustega.<br><br><b>Olulised mõisted ja rõhuasetus (nagu slaididel):</b> mõjusfäärid, pidurdamispoliitika, raudne eesriie, ideoloogiline vastasseis, sõjaline ja poliitiline heidutus.<br><br><b>Tagajärg ja tähendus:</b> Sündmus süvendas vastastikust umbusku ning mõjutas otseselt järgmisi samme külma sõja arengus, sealhulgas liitude loomist, kriiside teket ja võidurelvastumist."
+      },
+      "group": "Sõjad"
+    },
+    {
+      "start_date": {
+        "year": 1973,
+        "month": 1,
+        "day": 27
+      },
+      "text": {
+        "headline": "Pariisi rahuleping Vietnami sõjas",
+        "text": "<b>Taust ja kontekst:</b> Sündmus leidis aset külma sõja kujunemise perioodil, mil maailm jagunes järk-järgult kaheks vastandlikuks leeriks – USA juhitud demokraatlikuks Lääneks ja NSV Liidu juhitud kommunistlikuks Idaks.<br><br><b>Mis toimus:</b> USA taandus; Põhja- ja Lõuna-Vietnam jäid formaalselt alles, kuid sõjategevus jätkus.<br><br><b>Miks / eesmärk:</b> Mõlema poole eesmärgiks oli kindlustada oma mõjusfäär, tagada julgeolek ning takistada vastasleeri poliitilise ja ideoloogilise mõju levikut. Seda põhjendati sageli nii julgeoleku kui ka ideoloogiliste väärtustega.<br><br><b>Olulised mõisted ja rõhuasetus (nagu slaididel):</b> mõjusfäärid, pidurdamispoliitika, raudne eesriie, ideoloogiline vastasseis, sõjaline ja poliitiline heidutus.<br><br><b>Tagajärg ja tähendus:</b> Sündmus süvendas vastastikust umbusku ning mõjutas otseselt järgmisi samme külma sõja arengus, sealhulgas liitude loomist, kriiside teket ja võidurelvastumist."
+      },
+      "group": "Sõjad"
+    },
+    {
+      "start_date": {
+        "year": 1975,
+        "month": 4,
+        "day": 30
+      },
+      "text": {
+        "headline": "Saigon langeb",
+        "text": "<b>Taust ja kontekst:</b> Sündmus leidis aset külma sõja kujunemise perioodil, mil maailm jagunes järk-järgult kaheks vastandlikuks leeriks – USA juhitud demokraatlikuks Lääneks ja NSV Liidu juhitud kommunistlikuks Idaks.<br><br><b>Mis toimus:</b> Kommunistid vallutasid Lõuna-Vietnami pealinna; sõja viimane pööre.<br><br><b>Miks / eesmärk:</b> Mõlema poole eesmärgiks oli kindlustada oma mõjusfäär, tagada julgeolek ning takistada vastasleeri poliitilise ja ideoloogilise mõju levikut. Seda põhjendati sageli nii julgeoleku kui ka ideoloogiliste väärtustega.<br><br><b>Olulised mõisted ja rõhuasetus (nagu slaididel):</b> mõjusfäärid, pidurdamispoliitika, raudne eesriie, ideoloogiline vastasseis, sõjaline ja poliitiline heidutus.<br><br><b>Tagajärg ja tähendus:</b> Sündmus süvendas vastastikust umbusku ning mõjutas otseselt järgmisi samme külma sõja arengus, sealhulgas liitude loomist, kriiside teket ja võidurelvastumist."
+      },
+      "group": "Sõjad"
+    },
+    {
+      "start_date": {
+        "year": 1976,
+        "month": 7,
+        "day": 2
+      },
+      "text": {
+        "headline": "Vietnam ühineb",
+        "text": "<b>Taust ja kontekst:</b> Sündmus leidis aset külma sõja kujunemise perioodil, mil maailm jagunes järk-järgult kaheks vastandlikuks leeriks – USA juhitud demokraatlikuks Lääneks ja NSV Liidu juhitud kommunistlikuks Idaks.<br><br><b>Mis toimus:</b> Põhja- ja Lõuna-Vietnam ühinesid üheks Vietnami Sotsialistlikuks Vabariigiks.<br><br><b>Miks / eesmärk:</b> Mõlema poole eesmärgiks oli kindlustada oma mõjusfäär, tagada julgeolek ning takistada vastasleeri poliitilise ja ideoloogilise mõju levikut. Seda põhjendati sageli nii julgeoleku kui ka ideoloogiliste väärtustega.<br><br><b>Olulised mõisted ja rõhuasetus (nagu slaididel):</b> mõjusfäärid, pidurdamispoliitika, raudne eesriie, ideoloogiline vastasseis, sõjaline ja poliitiline heidutus.<br><br><b>Tagajärg ja tähendus:</b> Sündmus süvendas vastastikust umbusku ning mõjutas otseselt järgmisi samme külma sõja arengus, sealhulgas liitude loomist, kriiside teket ja võidurelvastumist."
+      },
+      "group": "Sõjad"
+    }
+  ]
+}
